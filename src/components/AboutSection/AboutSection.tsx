@@ -1,5 +1,0 @@
-export default AboutSection() {
-    return (
-        
-    )
-}
