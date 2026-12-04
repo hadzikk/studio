@@ -1,6 +1,7 @@
-@import url("https://api.fontshare.com/v2/css?f[]=satoshi@300,301,400,401,500,501,700,701,900,901&display=swap");
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@300,301,400,401,500,501,700,701,900,901&f[]=gambetta@300,301,400,401,500,501,600,601,700,701&display=swap");
 @import "tailwindcss";
 
 @theme {
-    --font-primary: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+    --font-primary: "Gambetta", system-ui, serif;
+    --font-secondary: "Satoshi", ui-sans-serif, system-ui, sans-serif;
 }
